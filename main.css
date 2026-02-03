@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+body {
+  background: hsl(0, 0%, 8%);
+  font-family: "Inter", sans-serif;
+  margin: 0;
+  padding: 0
+}
+
+.block {
+  background: hsl(0, 0%, 12%);
+  height: 65vh;
+  width: 390px;
+  margin: 17vh auto;
+  border-radius: 15px
+}
+
+img {
+  width: 90px;
+  border-radius: 50%;
+  margin: 40px 150px 0
+}
+
+#name {
+  color: hsl(0, 0%, 100%);
+  text-align: center;
+  margin: 25px auto 0;
+  font-size: 25px;
+  font-weight: 600
+}
+
+#geo {
+  color: hsl(75, 94%, 57%);
+  margin-top: 9px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700
+}
+
+#proffession {
+  color: hsl(0, 0%, 100%);
+  margin: 27px 0 30px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400
+}
+
+#nav {
+  list-style: none;
+  text-align: center;
+  padding-left: 0
+}
+
+#nav li {
+  display: block;
+  background: hsl(0, 0%, 20%);
+  line-height: 43px;
+  margin: 16px 40px 0px;
+  height: 45px;
+  color: hsl(0, 0%, 100%);
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 10px;
+  transition: 0.3s
+}
+
+#nav li:hover {
+  background: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+  cursor: pointer
+}
+
+.attribution {
+  font-size: 11px;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
