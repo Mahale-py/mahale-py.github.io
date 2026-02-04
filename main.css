@@ -9,8 +9,11 @@ body {
 
 .block {
   background: hsl(0, 0%, 12%);
-  height: 65vh;
+  height: 625px;
+  min-height: 600px;
   width: 390px;
+  min-width: 340px;
+  min-width: 340px;
   margin: 17vh auto;
   border-radius: 15px
 }
